@@ -5,5 +5,5 @@ Welcome to the ECOCOMPARE WIKI
 * Base URL : index.php
 
 ### mysql model
-[view model](/Ecocompare/web-site/mysql-data/Ecocompare-view-data-model.pdf)
-[dump sql](/Ecocompare/web-site/mysql-data/ecocompare-dump-nodata.sql)
+* [view model](/Ecocompare/web-site/tree/master/mysql-data/Ecocompare-view-data-model.pdf)
+* [dump sql](/Ecocompare/web-site/tree/master/mysql-data/ecocompare-dump-nodata.sql)
