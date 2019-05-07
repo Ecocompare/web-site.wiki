@@ -6,4 +6,4 @@ Welcome to the ECOCOMPARE WIKI
 
 ### mysql model
 * [view model](/Ecocompare/web-site/tree/master/mysql-data/Ecocompare-view-data-model.pdf)
-* [dump sql](/Ecocompare/web-site/tree/master/mysql-data/ecocompare-dump-nodata.sql)
+* [dump sql - no data](/Ecocompare/web-site/tree/master/mysql-data/ecocompare-dump-nodata.sql)
