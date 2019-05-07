@@ -5,4 +5,4 @@ Welcome to the ECOCOMPARE WIKI
 * Base URL : index.php
 
 ### mysql model
-[view model](/mysql-data)
+[view model](/Ecocompare/mysql-data)
