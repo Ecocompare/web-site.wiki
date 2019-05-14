@@ -12,4 +12,4 @@ Welcome to the ECOCOMPARE WIKI
 * 93 referenced labels
 * +110 environmental criterias for both product and packaging, based on the life cycle
 * [Use guide - French](https://www.ecocompare.com/methodologie/guide%20d'utilisation_methodologie_ecocompare.pdf)
-* [Product rating -  French] (https://www.ecocompare.com/methodologie/Guide_de_referencement_ecocompare.pdf)
+* [Product rating -  French](https://www.ecocompare.com/methodologie/Guide_de_referencement_ecocompare.pdf)
