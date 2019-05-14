@@ -9,5 +9,6 @@ Welcome to the ECOCOMPARE WIKI
 * [dump sql - no data](/Ecocompare/web-site/tree/master/mysql-data/ecocompare-dump-nodata.sql)
 
 ### methodology
-93 referenced labels
-+110 environmental criterias for both product and packaging, based on the life cycle
+* 93 referenced labels
+* +110 environmental criterias for both product and packaging, based on the life cycle
+* [guide d'utilisation](https://www.ecocompare.com/methodologie/guide%20d'utilisation_methodologie_ecocompare.pdf)
