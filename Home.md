@@ -7,3 +7,7 @@ Welcome to the ECOCOMPARE WIKI
 ### mysql model
 * [view model](/Ecocompare/web-site/tree/master/mysql-data/Ecocompare-view-data-model.pdf)
 * [dump sql - no data](/Ecocompare/web-site/tree/master/mysql-data/ecocompare-dump-nodata.sql)
+
+### methodology
+93 referenced labels
++110 environmental criterias for both product and packaging, based on the life cycle
